@@ -9,14 +9,25 @@ const body = document.querySelector("body");
 
 let isLight = false;
 
+let linkMyPrayers = document.getElementById("linkMyPrayers");
+let imgMyPrayers = document.getElementById("imgMyPrayers");
+
 function mudarTema() {
     if (isLight == false) { // verificarTema() == false 
         body.classList.add("light"); 
+        
+        linkMyPrayers.href = "assets/images/myprayers-noite.png";
+        imgMyPrayers.src = "assets/images/myprayers-noite.png";
+        imgMyPrayers.alt = "myprayers-noite.png";
 
         localStorage.setItem('tema', 'light');
         isLight = true;
     } else {
         body.classList.remove("light"); 
+
+        linkMyPrayers.href = "assets/images/myprayers-dia.png";
+        imgMyPrayers.src = "assets/images/myprayers-dia.png";
+        imgMyPrayers.alt = "myprayers-dia.png";
 
         localStorage.removeItem('tema');
         isLight = false;
@@ -63,4 +74,15 @@ document.addEventListener("DOMContentLoaded", function () {
     //         ulNav.classList.remove("menu-aberto");
     //     });
     // });
+
+    let idade = document.getElementById("idade");
+    let date = new Date();
+    idade.textContent = date.getFullYear() - 2009;
+
+    let ano = document.getElementById("ano");
+    if (date.getFullYear() == 2027) {
+        ano.textContent = "4";
+    } else {
+        ano.textContent = "3";
+    }
 });

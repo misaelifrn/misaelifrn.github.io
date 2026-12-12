@@ -369,6 +369,10 @@ nav ul li a {
 
 section {
     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 footer {
@@ -388,6 +392,13 @@ footer p {
 /**/
 
 /* Estilização de classes */
+/* .inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+} */
+
 .meuport {
     font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-weight: 800;
@@ -487,13 +498,13 @@ nav ul {
     border-radius: 20px;
     border: 1px solid rgb(255, 255, 255, 0.1);
 
-    height: 500px;
-    width: auto;
+    height: 560px; 
+    width: 100%;
     overflow-y: hidden;
 }
 
-.projetos-itens img {
-    height: 250px;
+.projetos-itens a img {
+    height: 300px;
     width: 100%;
     object-fit: cover;
     overflow: hidden;
@@ -506,6 +517,7 @@ nav ul {
     background-color: rgb(255, 255, 255, 0.3);
     height: 100%;
     padding: 10px;
+    margin-top: -10px;
 
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
@@ -641,7 +653,7 @@ nav ul {
     border: 1px solid rgb(255, 255, 255, 0.1);
 
     padding: 30px;
-    width: 50%;
+    width: 100%;
     margin: auto;
 }
 
@@ -714,7 +726,7 @@ nav ul {
 /**/
 
 /* Estilização de ids */
-#inicio {
+/* #inicio {
     margin-top: 10%;
 }
 
@@ -732,7 +744,7 @@ nav ul {
 
 #contato {
     height: 75vh;
-}
+} */
 
 /**/
 
@@ -954,13 +966,27 @@ body.light footer {
 
     .sobre-box p,
     .habilidades p {
-        width: 90%;
+        width: 100%;
     }
 
     .projetos-container {
         flex-direction: column;
-        width: 90%;
+        width: 100%;
         margin: auto
+    }
+
+    .projetos-itens {
+        height: auto;
+    }
+
+    .projetos-itens a img {
+        height: 300px;
+        width: 100%;
+        object-fit: cover;
+        overflow: hidden;
+
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
     }
 
     .habilidades h1,
@@ -1020,15 +1046,11 @@ body.light footer {
 
     #projetos {
         height: auto;
-        margin-bottom: 100%;
+        margin-bottom: 10%;
     }
 
     #sobre {
         margin-bottom: 30%;
-    }
-
-    #habilidades {
-        height: 90vh;
     }
 
     .icons-habilidades {
